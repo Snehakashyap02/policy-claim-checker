@@ -1,0 +1,17 @@
+[
+  {
+    "name": "supported",
+    "answer": "Customers may request a refund within 30 days of purchase if they provide the order number.",
+    "expected": "SUPPORTED"
+  },
+  {
+    "name": "not_supported",
+    "answer": "Customers receive complimentary international shipping on every order.",
+    "expected": "NOT_SUPPORTED"
+  },
+  {
+    "name": "in_between",
+    "answer": "Approved refunds arrive in 5 to 7 days.",
+    "expected": "UNCERTAIN"
+  }
+]
